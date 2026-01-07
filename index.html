@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    
+<div class="app">
+
+
+  <header class="header">
+    <h2>CryptoPulse Terminal</h2>
+    <div class="balance">
+      Total Balance: <span id="totalBalance">$0.00</span>
+    </div>
+  </header>
+
+  <main class="content">
+
+
+    <section class="glass">
+      <h3> Market</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Coin</th>
+            <th>Price</th>
+            <!-- <th>Buy</th> -->
+          </tr>
+        </thead>
+        <tbody id="marketBody"></tbody>
+      </table>
+    </section>
+
+
+    <section class="glass">
+      <h3> Portfolio</h3>
+      <ul id="portfolioList"></ul>
+    </section>
+
+  </main>
+
+</div>
+
+<div id="loader" class="loader hidden"></div>
+
+
+
+
+
+
+    <script src="./index.js"></script>
+</body>
+</html>
